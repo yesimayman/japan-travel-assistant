@@ -1,0 +1,4 @@
+requests
+chromadb
+google-genai
+tokenizers<1
