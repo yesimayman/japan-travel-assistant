@@ -1,4 +1,5 @@
 requests
 chromadb
 google-genai
+streamlit
 tokenizers<1
